@@ -32,5 +32,5 @@ print()
 print("n doubles from 1000 to 2000. How many times more steps?")
 print("   Formula     x", formula_steps(2000) / formula_steps(1000))
 print("   Loop     x", loop_steps(2000) / loop_steps(1000))
-print("   Double Loop     x", double_loop_steps(2000) / double_loop_steps(1000))
+print("   Double Loop     x", (double_loop_steps(2000) / double_loop_steps(1000) ,2))
 
